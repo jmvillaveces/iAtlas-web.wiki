@@ -1,0 +1,32 @@
+Welcome to the iAtlas-web wiki.
+
+#Import Data
+iAtlas is able to import data from three different sources:
+
+##From Public Databases
+1. Click the import button.
+1. Select the database to import data from.
+1. Add a list of comma separated identifiers or a well defined [MIQL] (http://www.nature.com/nmeth/journal/v8/n7/full/nmeth.1637.html) query.
+1. Click the update button.
+
+##From SIF Files
+Lines in a SIF file specify a source node, a relationship type (or edge type), and one or more target nodes. More information [here] (http://wiki.cytoscape.org/Cytoscape_User_Manual/Network_Formats). 
+
+1. Click the import button.
+1. Select the 'From SIF File' tab.
+1. Choose the file to upload.
+1. Click the update button.
+
+##From Tabulated Files
+A pair of tab separated files, one for nodes and another for interactions where the first column in the nodes file corresponds to a unique identifier and subsequent columns represent node properties (e.g. alternative identifiers). While the interactions file defines connections between two nodes using the first and second columns to demark the interacting partners unique identifier. As with the nodes file, subsequent columns are optional and correspond to interaction properties (e.g. evidence score, interaction type and detection method).
+
+1. Click the import button.
+1. Select the 'From Tabulated Files' tab.
+1. Choose the files to upload.
+1. Click the update button.
+
+#Layouts
+
+
+#Visual Properties
+#Community Detection
