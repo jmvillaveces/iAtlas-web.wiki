@@ -1,5 +1,6 @@
 Welcome to the iAtlas-web wiki.
 
+[[images/Screen Shot.png]]
 #Import Data
 iAtlas is able to import data from three different sources:
 
@@ -26,7 +27,9 @@ A pair of tab separated files, one for nodes and another for interactions where 
 1. Click the update button.
 
 #Layouts
+Layout algorithms shape the graph in accordance to different metrics. The Layout menu allows users to choose a layout.
 
+[[images/layouts.gif]]
 
 #Visual Properties
 #Community Detection
