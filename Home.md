@@ -49,8 +49,8 @@ In order to apply a visual style, please follow the steps bellow:
 1. Click ok
 
 [[images/visual.gif]]
-  
-
-
 
 #Community Detection
+iAtlas use [jLouvain](https://github.com/upphiminn/jLouvain) to detect communities within the graph. In order to use this feature, just click the community detection button.
+
+[[images/community.gif]]
