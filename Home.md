@@ -1,4 +1,6 @@
-Welcome to the iAtlas-web wiki.
+The Interaction Atlas (iAtlas) is a web-based application for visualizing molecular interaction networks. It provides several visual and analysis algorithms and is able to build networks from several public databases as well as SIF and tabulated files.
+
+[[images/Screen Shot.png]]
 
 #Import Data
 iAtlas is able to import data from three different sources:
@@ -26,7 +28,29 @@ A pair of tab separated files, one for nodes and another for interactions where 
 1. Click the update button.
 
 #Layouts
+Layout algorithms shape the graph in accordance to different metrics. The Layout menu allows users to choose a layout.
 
+[[images/layouts.gif]]
 
 #Visual Properties
+Visual properties can be tweaked by applying mappers to network data attributes. Three kinds of mappers are supported:
+
+1. **Direct**: takes the value of a given network data attribute and applies it directly to a visual property.
+1. **Transform**: creates a linear mapping taking the minimum and maximum value of the selected data attribute. This feature can only be applied to numerical properties.
+1. **Discrete**: allows the user to manually set visual properties for a given data attribute.
+
+In order to apply a visual style, please follow the steps bellow:
+
+1. Click the settings button
+1. Select the set of properties you want to set (General, Node, Edge).
+1. Click the configuration button
+1. Select the attribute and mapping type
+1. If needed, input the mapping values
+1. Click ok
+
+[[images/visual.gif]]
+  
+
+
+
 #Community Detection
