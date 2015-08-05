@@ -54,3 +54,8 @@ In order to apply a visual style, please follow the steps bellow:
 iAtlas use [jLouvain](https://github.com/upphiminn/jLouvain) to detect communities within the graph. In order to use this feature, just click the community detection button.
 
 [[images/community.gif]]
+
+#Pathway Enrichment Analysis
+[Reactome] (https://www.reactome.org) is used to perform a pathway enrichment analysis and the 20 most statistically significant pathways present in the current network are displayed.
+
+[[images/pathway.gif]]
