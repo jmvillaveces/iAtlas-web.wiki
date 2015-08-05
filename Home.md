@@ -33,4 +33,10 @@ Layout algorithms shape the graph in accordance to different metrics. The Layout
 [[images/layouts.gif]]
 
 #Visual Properties
+Visual properties can be tweaked by applying mappers to network data attributes. Three kinds of mappers are supported:
+
+1. **Direct**: takes the value of a given network data attribute and applies it directly to a visual property.
+1. **Transform**: creates a linear mapping taking the minimum and maximum value of the selected data attribute. This feature can only be applied to numerical properties.
+1. **Discrete**: allows the user to manually set visual properties for a given data attribute.
+
 #Community Detection
